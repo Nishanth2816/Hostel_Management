@@ -34,5 +34,5 @@ Contributions to the project are welcome! If you have suggestions for improvemen
 
 ## Contact
 For any inquiries or support, please connect with :
-- Email: cse220001043@iiti.ac.in
-- GitHub: [Madan P](https://github.com/Madan-2004)
+- Email: cse220001043@iiti.ac.in, mems220005032@iiti.ac.in
+- GitHub: [Madan P](https://github.com/Madan-2004) , [L Nishanth](https://github.com/Nishanth2816)
